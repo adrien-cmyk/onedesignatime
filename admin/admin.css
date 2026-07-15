@@ -1,0 +1,119 @@
+/* ============================================================================
+   One Design a Time — Admin (blanc / noir / carré)
+   ============================================================================ */
+*,*::before,*::after{box-sizing:border-box;border-radius:0!important}
+:root{--ink:#0a0a0a;--paper:#fff;--line:#e2e2e2;--mut:#6b6b6b;--bg:#f6f6f6;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.5}
+a{color:inherit}
+h1{font-size:22px;font-weight:700;margin:0;letter-spacing:.01em}
+.muted{color:var(--mut)}
+.hint{color:var(--mut);font-weight:400;font-size:12px;text-transform:none;letter-spacing:0}
+
+/* Flash */
+.flash{position:fixed;top:0;left:0;right:0;z-index:100;padding:13px 20px;font-weight:600;font-size:14px;color:#fff;text-align:center}
+.flash--ok{background:#0a0a0a}
+.flash--err{background:#b00020}
+
+/* Connexion */
+.gate{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.gate__card{background:#fff;border:1.5px solid var(--ink);padding:40px;max-width:380px;width:100%}
+.gate__brand{font-weight:800;font-size:16px;letter-spacing:.02em;margin-bottom:6px}
+.gate__card label{display:block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:18px 0 8px}
+
+/* En-tête */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);
+  display:flex;justify-content:space-between;align-items:center;padding:16px 26px}
+.top__brand{font-weight:800;font-size:14px}.top__brand em{color:var(--mut);font-style:normal;font-weight:500}
+.top__actions{display:flex;gap:20px}
+.lnk{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-bottom:1.5px solid var(--ink);padding-bottom:2px}
+.lnk--out{color:#b00020;border-color:#b00020}
+
+/* Layout */
+.wrap{max-width:1000px;margin:0 auto;padding:30px 22px 100px}
+.sechead{display:flex;justify-content:space-between;align-items:center;margin:10px 0 6px}
+.sechead--mt{margin-top:60px;border-top:1px solid var(--line);padding-top:40px}
+.lead{color:var(--mut);font-size:14px;margin:0 0 22px;max-width:70ch}
+.empty{color:var(--mut);padding:20px;border:1px dashed var(--line);background:#fff}
+.empty--sm{padding:12px;font-size:14px}
+
+/* Champs */
+.f{margin-bottom:16px}
+.f label{display:block;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:7px}
+.in{width:100%;font-family:var(--sans);font-size:15px;color:var(--ink);background:#fff;border:1.5px solid var(--ink);padding:11px 12px;-webkit-appearance:none;appearance:none}
+.in:focus{outline:none;box-shadow:inset 0 0 0 1.5px var(--ink)}
+textarea.in{resize:vertical}
+.in--conte{font-size:14px;line-height:1.6}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.f--sm{max-width:100%}
+
+/* Boutons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4em;font-family:var(--sans);
+  font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;
+  border:1.5px solid var(--ink);padding:13px 22px;cursor:pointer;transition:background .15s,color .15s}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn--ghost{background:#fff;color:var(--ink)}.btn--ghost:hover{background:var(--ink);color:#fff}
+.btn--add{padding:11px 18px}
+.btn--danger{background:#fff;color:#b00020;border-color:#b00020}.btn--danger:hover{background:#b00020;color:#fff}
+.add{background:#fff;border:1.5px dashed var(--ink);padding:9px 16px;font-size:13px;font-weight:600;cursor:pointer;margin-top:4px}
+.add:hover{background:var(--ink);color:#fff}
+.mini{width:34px;height:38px;background:#fff;border:1.5px solid var(--ink);cursor:pointer;font-size:14px;line-height:1;display:inline-flex;align-items:center;justify-content:center}
+.mini:hover{background:var(--ink);color:#fff}
+.mini:disabled{opacity:.3;cursor:not-allowed}
+.mini--del{border-color:#b00020;color:#b00020}.mini--del:hover{background:#b00020;color:#fff}
+
+/* Lots */
+.lot{background:#fff;border:1.5px solid var(--ink);margin-bottom:16px}
+.lot__sum{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;padding:16px 20px}
+.lot__sum::-webkit-details-marker{display:none}
+.lot__id{font-weight:700;font-size:13px;color:var(--mut);min-width:44px}
+.lot__name{font-weight:600;font-size:16px;flex:1}
+.lot__price{font-weight:600;font-size:14px}
+.badge{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;border:1.5px solid var(--ink)}
+.badge--brouillon{background:#fff;color:var(--mut);border-color:var(--line)}
+.badge--a_venir{background:#fff;color:var(--ink)}
+.badge--en_cours{background:var(--ink);color:#fff}
+.badge--clos{background:#ffe58a;color:#5a4a00;border-color:#caa300}
+.badge--termine{background:#efefef;color:var(--mut);border-color:var(--line)}
+.lot__body{padding:6px 20px 24px;border-top:1px solid var(--line)}
+.subhead{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:26px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+
+/* Fiche rows */
+.rows{display:flex;flex-direction:column;gap:8px}
+.frow{display:grid;grid-template-columns:1fr 1.3fr auto auto auto;gap:6px;align-items:stretch}
+
+/* Photos */
+.photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px;margin-bottom:14px}
+.ph{border:1px solid var(--line);background:#fafafa}
+.ph__img{aspect-ratio:1/1;overflow:hidden;background:#eee}
+.ph__img img{width:100%;height:100%;object-fit:cover}
+.ph__act{display:flex;align-items:center;gap:4px;padding:6px;flex-wrap:wrap}
+.ph__act form{margin:0}
+.ph__main{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:#fff;padding:3px 6px;margin-right:auto}
+.photoadd{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.in--file{padding:9px;background:#fff}
+
+/* Enchères */
+.bids{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
+.bids th{text-align:left;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);border-bottom:1.5px solid var(--ink);padding:8px 8px}
+.bids td{padding:9px 8px;border-bottom:1px solid var(--line)}
+.bids__lead{background:#fbfbe8}
+.bids__amt{font-weight:700;white-space:nowrap}
+.tag{font-size:9px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:#fff;padding:2px 5px;margin-left:6px}
+.bids td form{margin:0}
+
+/* Actions lot */
+.lotactions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.lotactions form{margin:0}
+.lotactions__del{margin-left:auto}
+
+.savebar{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.card{background:#fff;border:1.5px solid var(--ink);padding:22px}
+
+@media(max-width:720px){
+  .grid2,.grid3{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr 1fr auto auto auto}
+  .bids{display:block;overflow-x:auto;white-space:nowrap}
+  .lotactions__del{margin-left:0}
+}

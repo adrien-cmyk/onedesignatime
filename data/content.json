@@ -1,0 +1,100 @@
+{
+    "site": {
+        "titre": "One Design a Time",
+        "baseline": "Une œuvre d’art à la fois",
+        "intro": "Galerie de pièces uniques. Un seul objet à la fois — présenté, raconté, puis confié au plus offrant. Chaque objet porte son conte.",
+        "email_admin": "adrien@ademus.ch",
+        "contact_email": "adrien@ademus.ch",
+        "contact_tel": "",
+        "livraison": "Livraison possible par la poste (colis 10 kg), frais de port à la charge de l’acquéreur. Remise en main propre également possible.",
+        "visite": "La visite de l’objet avant d’enchérir est possible et vivement encouragée. Écrivez-nous pour convenir d’un rendez-vous.",
+        "adresse": "Suisse"
+    },
+    "lots": [
+        {
+            "id": "001",
+            "ref": "#001",
+            "statut": "en_ligne",
+            "titre": "Lueur du temps",
+            "sous_titre": "Lampadaire unique — phare de 1934 sur trépied d’arpenteur Kern",
+            "resume": "Lampadaire d’exception né d’un phare de 1934 et d’un trépied d’arpenteur Kern, restaurés et assemblés à la main en Suisse. Pièce unique #001.",
+            "conte_titre": "Le phare du refuge",
+            "conte": "Hiver 1934.\n\nTout en haut d’un col, un petit refuge de pierre tenait tête à la montagne. Au-dessus de sa porte veillait un phare — un simple projecteur, que le gardien allumait chaque soir de tempête pour signaler l’abri à ceux que la nuit surprendrait.\n\nCe soir-là, deux marcheurs étaient partis trop tard.\n\nIls avaient cru rejoindre le refuge avant la nuit. Mais en montagne, l’heure ne pardonne pas. En quelques minutes, le ciel se referma. La neige se mit à tomber à l’horizontale, effaçant le sentier, les cairns, et jusqu’à la trace de leurs propres pas.\n\nLe froid, lui, ne perdait pas de temps. Il s’installait, méthodique, gagnant les doigts, puis les bras, puis la volonté. Chaque minute comptait double : rester immobile, c’était s’endormir dans le froid ; avancer sans repère, c’était tourner en rond jusqu’à l’épuisement.\n\nPuis, très loin au-dessus d’eux, ils virent une lumière.\n\nD’abord un éclat faible, presque irréel, qui apparaissait et disparaissait derrière les tourbillons de neige. Le phare du refuge. Immobile dans la tempête, il perçait la nuit d’un même faisceau, sans faiblir.\n\nIls marchèrent vers elle.\n\nToute la nuit, ils remontèrent en gardant les yeux sur ce point de lumière. Quand la neige l’effaçait, ils s’arrêtaient, comptaient les secondes, et repartaient dès qu’il réapparaissait. Mètre après mètre, heure après heure, la lumière les tira vers le haut.\n\nAu lever du jour, épuisés, gelés, ils poussèrent la porte du refuge. Ils étaient vivants.\n\nLe phare, lui, brûlait encore.\n\nBien plus tard, restauré et remonté à la main sur un trépied d’arpenteur Kern — un instrument fait, lui aussi, pour tenir droit dans le vent — il poursuit sa mission sous une nouvelle forme.\n\nCette nuit-là, il n’avait pas seulement éclairé la montagne. <strong>Il avait donné à deux êtres le temps d’arriver.</strong>",
+            "prix_depart": 1090,
+            "prix_achat_direct": 1890,
+            "increment": 50,
+            "date_debut": "2026-07-15T13:25",
+            "date_fin": "2026-08-14T20:00",
+            "photos": [
+                "assets/lots/001/lot-001-01.jpg",
+                "assets/lots/001/lot-001-02.jpg",
+                "assets/lots/001/lot-001-03.jpg",
+                "assets/lots/001/lot-001-04.jpg",
+                "assets/lots/001/lot-001-05.jpg",
+                "assets/lots/001/lot-001-06.jpg",
+                "assets/lots/001/lot-001-07.jpg",
+                "assets/lots/001/lot-001-08.jpg",
+                "assets/lots/001/lot-001-09.jpg",
+                "assets/lots/001/lot-001-10.jpg",
+                "assets/lots/001/lot-001-11.jpg",
+                "assets/lots/001/lot-001-12.jpg"
+            ],
+            "fiche": [
+                {
+                    "label": "Pièce unique",
+                    "valeur": "#001"
+                },
+                {
+                    "label": "Auteur",
+                    "valeur": "Adrien Thétaz"
+                },
+                {
+                    "label": "Fabrication",
+                    "valeur": "Artisanale, en Suisse"
+                },
+                {
+                    "label": "Année du phare",
+                    "valeur": "1934"
+                },
+                {
+                    "label": "Trépied",
+                    "valeur": "Kern, Aarau (Suisse)"
+                },
+                {
+                    "label": "Structure supérieure",
+                    "valeur": "Aluminium usiné et acier façonné"
+                },
+                {
+                    "label": "Électricité",
+                    "valeur": "230 V"
+                },
+                {
+                    "label": "Douille",
+                    "valeur": "E27"
+                },
+                {
+                    "label": "Poids",
+                    "valeur": "8 kg"
+                },
+                {
+                    "label": "Câble",
+                    "valeur": "Textile noir avec interrupteur"
+                },
+                {
+                    "label": "Orientation",
+                    "valeur": "Phare réglable"
+                },
+                {
+                    "label": "Sécurité",
+                    "valeur": "Mise à la terre de la structure métallique"
+                },
+                {
+                    "label": "Bois",
+                    "valeur": "Essence restaurée, finition satinée protectrice"
+                }
+            ],
+            "encheres": [],
+            "vendu": null
+        }
+    ]
+}

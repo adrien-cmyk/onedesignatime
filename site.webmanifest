@@ -1,0 +1,12 @@
+{
+  "name": "One Design a Time",
+  "short_name": "ODAT",
+  "description": "Une œuvre d’art à la fois — galerie de pièces uniques aux enchères.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
